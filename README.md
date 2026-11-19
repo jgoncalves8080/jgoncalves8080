@@ -1,16 +1,23 @@
-### Hi there 👋
+## Olá, sou o José Gonçalves 👋
 
-<!--
-**jgoncalves8080/jgoncalves8080** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Frontend Engineer** com 7 anos de experiência em **React, Next.js e TypeScript**. Atualmente na **Axians**, em projetos dos Serviços Partilhados do Ministério da Saúde (SPMS), como a plataforma **Vacinas**, usada pelos centros de saúde de Portugal.
 
-Here are some ideas to get you started:
+- 🚀 Foco em performance (Core Web Vitals), acessibilidade (WCAG AA) e arquitetura frontend escalável
+- 🧩 Micro-frontends, Design Systems com Storybook, Clean e Onion Architecture
+- 🧪 Testes com Jest, React Testing Library e Cypress
+- 🌍 Fundador da [AngoJS](https://www.youtube.com/@angojs), comunidade angolana de JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Produtos que criei
+
+| Projeto | O que é |
+| --- | --- |
+| [Treina](https://www.treinaapp.com/) | App de fitness com gamificação para criar o hábito de treinar (App Store) |
+| [Quita](https://www.quita-app.com) | App para registar e controlar dívidas entre pessoas conhecidas |
+
+### Stack
+
+`React` `Next.js` `TypeScript` `JavaScript` `Tailwind CSS` `Redux` `Zustand` `GraphQL` `Storybook` `Jest` `Cypress` `Node.js` `NestJS`
+
+### Contacto
+
+[LinkedIn](https://www.linkedin.com/in/jgoncalves8080/) · [Email](mailto:jgoncalves8080@gmail.com) · [YouTube](https://www.youtube.com/@angojs)
