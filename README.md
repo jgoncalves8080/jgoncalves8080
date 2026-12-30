@@ -1,6 +1,6 @@
 ## Olá, sou o José Gonçalves 👋
 
-**Frontend Engineer** com 7 anos de experiência em **React, Next.js, React Native e TypeScript**. Trabalho na consultora **Trend4IT**. Participei em projetos dos Serviços Partilhados do Ministério da Saúde (SPMS): o **PNPSO**, Programa Nacional de Promoção da Saúde Oral, e o **Vacinas**, a plataforma de registo de vacinas.
+**Frontend Engineer** com 8 anos de experiência em **React, Next.js, React Native e TypeScript**. Trabalho na consultora **Trend4IT**. Participei em projetos dos Serviços Partilhados do Ministério da Saúde (SPMS): o **PNPSO**, Programa Nacional de Promoção da Saúde Oral, e o **Vacinas**, a plataforma de registo de vacinas.
 
 - 🚀 Foco em performance (Core Web Vitals), acessibilidade (WCAG AA) e arquitetura frontend escalável
 - 🧩 Micro-frontends, Design Systems com Storybook, Clean e Onion Architecture
